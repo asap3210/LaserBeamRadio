@@ -58,4 +58,4 @@ The KY-008 is a laser module: never aim it at eyes or reflective surfaces. Keep 
 
 ## License
 
-No license file yet: add the one you prefer before sharing the repository.
+Free for anyone to use, modify and share under the [MIT License](LICENSE), as long as you credit the project and link to <https://github.com/asap3210/LaserBeamRadio>. This covers the hardware designs, G-code, BOMs, firmware and docs.
