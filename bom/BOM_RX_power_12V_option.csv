@@ -1,0 +1,5 @@
+Ref,Value,Qty,Description,Notes
+D1,1N5819,1,Schottky diode,Reverse-polarity protection
+U1,L7809CV,1,9 V linear regulator TO-220,12 V source down to 9 V for the whole RX board
+C in/out,100 nF + 100 µF,2,Capacitors on the 7809 output,See docs/assembly/RX_assembly_12V.svg
+LS,16 Ω,1,Speaker,With 12 V sources use a 16 Ω speaker and moderate volume

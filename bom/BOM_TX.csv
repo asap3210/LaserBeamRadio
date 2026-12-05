@@ -1,0 +1,13 @@
+Ref,Value,Qty,Description,Notes
+Q1,S8050,1,NPN transistor TO-92,Current sink for the laser. Pinout E-B-C marked on the template
+Rt,10 kΩ,1,Resistor 1/4 W,+5 V to base
+Re,33 Ω,1,Resistor 1/4 W,Emitter resistor
+Rin,100 Ω,1,Resistor 1/4 W,Audio series resistor
+VR3,5 kΩ,1,Potentiometer (off board),Sets laser DC current. Start at minimum. Limit 25 mA
+VR1,10 kΩ,1,Potentiometer (off board),Audio level
+C1,10 µF,1,Electrolytic capacitor,"+ towards VR1"
+Cd,100 nF,1,Ceramic capacitor,Supply decoupling
+LD,KY-008 650 nm,1,Laser diode module (red),LD+ to +5 V and LD- to Q1 collector. Class 3R: never point at eyes
+J5,2-pin header,1,+5 V / GND input,5 V USB supply
+JIN,2-pin header,1,Audio input,"Phone or ESP32 DAC"
+LD header,2-pin header,1,Laser connection,

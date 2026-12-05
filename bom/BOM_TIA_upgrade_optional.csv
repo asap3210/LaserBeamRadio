@@ -1,0 +1,9 @@
+Ref,Value,Qty,Description,Notes
+U1,TL072,1,Dual JFET op-amp DIP-8,Optional unbuilt upgrade: half A used as transimpedance amplifier
+Rf1/Rf2/Rf3,10 k / 47 k / 100 k,3,Feedback resistors,Closing only one jumper (JP1/JP2/JP3) selects 10, 47 or 100 mV per µA
+Cf1/Cf2/Cf3,1 n / 220 p / 100 p,3,Ceramic capacitors,Roll-off near 15 kHz
+R1/R2,10 kΩ,2,Resistors,Divider that creates Vref
+R3,100 Ω,1,Resistor,Supply filter
+C1,10 µF,1,Electrolytic capacitor,Filters Vref
+C2,100 µF,1,Electrolytic capacitor,Filters Vf
+C3,100 nF,1,Ceramic capacitor,Next to TL072 pins 8 and 4

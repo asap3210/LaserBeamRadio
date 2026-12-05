@@ -1,0 +1,31 @@
+Ref,Value,Qty,Description,Notes
+PD,BPW34,1,Silicon photodiode,K to +5 V and A to pad PDA. Add a lens and a 650 nm red filter for range
+Q2,2N3904,1,NPN transistor TO-92,Input amplifier. Pinout E-B-C marked on the template
+IC2,LM386N,1,Audio power amplifier DIP-8,Use a DIP-8 socket. Notch up
+IC2 socket,DIP-8,1,IC socket,
+Rb1,47 kΩ,1,Resistor 1/4 W,+5 V to Q2 base
+Rb2,20 kΩ,1,Resistor 1/4 W,Q2 base to ground
+Rc,2 kΩ,1,Resistor 1/4 W,Q2 collector load
+Re2,1 kΩ,1,Resistor 1/4 W,Q2 emitter
+Rpd,22 kΩ,1,Resistor 1/4 W,Photodiode load. Use 1–2.2 kΩ for daylight operation
+Ra1,22 kΩ,1,Resistor 1/4 W,ADC bias divider (top)
+Ra2,10 kΩ,1,Resistor 1/4 W,ADC bias divider (bottom)
+Rs,1 kΩ,1,Resistor 1/4 W,Series resistor to JADC
+R4,10 Ω,1,Resistor 1/4 W,Zobel network
+Cin,100 nF,1,Ceramic capacitor,Input coupling
+Cd2,100 nF,1,Ceramic capacitor,Supply decoupling
+C8,47 nF,1,Ceramic capacitor,Zobel network
+Ce,10 µF,1,Electrolytic capacitor,Q2 emitter bypass
+Co,10 µF,1,Electrolytic capacitor,Q2 collector output
+Ca,10 µF,1,Electrolytic capacitor,ADC branch coupling
+C5,10 µF,1,Electrolytic capacitor,Volume pot to LM386 input
+C6,10 µF,1,Electrolytic capacitor,LM386 bypass (pin 7)
+C7,10 µF,1,Electrolytic capacitor,LM386 gain (pins 1-8): gain 200
+C9,220 µF,1,Electrolytic capacitor,LM386 output to speaker
+VR4,10 kΩ,1,Potentiometer (off board),Volume
+LS,8 Ω ≥ 1 W,1,Speaker,
+J5,2-pin header,1,+5 V / GND input,5 V USB supply
+JADC,2-pin header,1,ADC output,To ESP32 GPIO34 or Arduino Nano A0 + common GND
+PD header,2-pin header,1,Photodiode connection,
+LS header,2-pin header,1,Speaker connection,
+Wire links,Insulated wire,2,Ground links on the v2 board,Rb2.2–J5.GND and Ra2.2–Cd2.2

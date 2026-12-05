@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1750 1160" width="1750" height="1160" font-family="Helvetica, Arial, sans-serif">
+<rect width="1750" height="1160" fill="#ffffff"/>
+<text x="40" y="42" font-size="28" text-anchor="start" font-weight="bold" fill="#222">Mini TIA board for the BPW34 photodiode · full schematic</text>
+<text x="40" y="68" font-size="16" text-anchor="start" font-weight="normal" fill="#555">Powered from the RX board 9 V (J1-3 and J1-4) · A = photodiode pad A · OUT = to the Co + pad · 4 connections in total</text>
+<rect x="40" y="90" width="500" height="250" rx="8" fill="#fff8d0" stroke="#d9b800" stroke-width="3"/>
+<text x="56" y="114" font-size="14" text-anchor="start" font-weight="bold" fill="#7a5f00">SUPPLY FILTER</text>
+<circle cx="80" cy="170" r="8" fill="#e6b800" stroke="#6b5a1e" stroke-width="2"/>
+<text x="60" y="150" font-size="14" text-anchor="start" font-weight="bold" fill="#c25e00">J1-3 · 9 V</text>
+<path d="M80 170 H180" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="180.0" y="161" width="60" height="18" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M240 170 H480" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="210" y="150" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">R3 · 100 Ω</text>
+<circle cx="330" cy="170" r="4.5" fill="#222"/>
+<circle cx="420" cy="170" r="4.5" fill="#222"/>
+<path d="M330 170 V230" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M317 230 H343" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M317 238 H343" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="312" y="232" font-size="15" text-anchor="end" font-weight="bold" fill="#222">+</text>
+<path d="M330 238 V285" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M330 285 V289" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M320.0 289 H340.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M323.5 294 H336.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M327.0 299 H333.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="322" y="266" font-size="13" text-anchor="end" font-weight="normal" fill="#222">C2 · 100 µF</text>
+<path d="M420 170 V230" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M407 230 H433" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M407 238 H433" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M420 238 V285" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M420 285 V289" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M410.0 289 H430.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M413.5 294 H426.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M417.0 299 H423.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="436" y="238" font-size="13" text-anchor="start" font-weight="normal" fill="#222">C3 · 100 nF</text>
+<rect x="484" y="158" width="32" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="500.0" y="175.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vf</text>
+<circle cx="80" cy="255" r="8" fill="#e6b800" stroke="#6b5a1e" stroke-width="2"/>
+<path d="M80 255 V262" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M80 262 V266" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M70.0 266 H90.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M73.5 271 H86.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M77.0 276 H83.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="100" y="259" font-size="14" text-anchor="start" font-weight="bold" fill="#222">J1-4 · GND</text>
+<rect x="570" y="90" width="270" height="250" rx="8" fill="#fff8d0" stroke="#d9b800" stroke-width="3"/>
+<text x="586" y="114" font-size="14" text-anchor="start" font-weight="bold" fill="#7a5f00">Vref REFERENCE</text>
+<rect x="649.0" y="126" width="32.0" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="665.0" y="143.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vf</text>
+<path d="M665 150 V165" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="657" y="165" width="16" height="40" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M665 205 V255" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="665" cy="235" r="4.5" fill="#222"/>
+<rect x="657" y="255" width="16" height="40" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M665 295 V305" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665 305 V309" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M655.0 309 H675.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M658.5 314 H671.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M662.0 319 H668.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M665 235 H735 V262" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M722 262 H748" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M722 270 H748" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="717" y="264" font-size="15" text-anchor="end" font-weight="bold" fill="#222">+</text>
+<path d="M735 270 V305" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M735 305 V309" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M725.0 309 H745.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M728.5 314 H741.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M732.0 319 H738.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="565" y="223" width="50" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="590.0" y="240.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vref</text>
+<path d="M615 235 H665" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="681" y="190" font-size="13" text-anchor="start" font-weight="normal" fill="#222">R1 · 10 k</text>
+<text x="650" y="280" font-size="13" text-anchor="end" font-weight="normal" fill="#222">R2 · 10 k</text>
+<text x="751" y="272" font-size="13" text-anchor="start" font-weight="normal" fill="#222">C1 · 10 µF</text>
+<rect x="870" y="90" width="830" height="250" rx="8" fill="#fafafa" stroke="#bbb" stroke-width="2"/>
+<text x="886" y="114" font-size="15" text-anchor="start" font-weight="bold" fill="#222">PARTS LIST</text>
+<text x="886" y="140" font-size="13" text-anchor="start" font-weight="bold" fill="#222">U1</text>
+<text x="1040" y="140" font-size="13" text-anchor="start" font-weight="normal" fill="#222">TL072 (DIP-8)</text>
+<text x="1290" y="140" font-size="13" text-anchor="start" font-weight="normal" fill="#444">amplifier; half A is used</text>
+<text x="886" y="160" font-size="13" text-anchor="start" font-weight="bold" fill="#222">R1, R2</text>
+<text x="1040" y="160" font-size="13" text-anchor="start" font-weight="normal" fill="#222">10 kΩ</text>
+<text x="1290" y="160" font-size="13" text-anchor="start" font-weight="normal" fill="#444">divider that creates Vref</text>
+<text x="886" y="180" font-size="13" text-anchor="start" font-weight="bold" fill="#222">R3</text>
+<text x="1040" y="180" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 Ω</text>
+<text x="1290" y="180" font-size="13" text-anchor="start" font-weight="normal" fill="#444">9 V filter</text>
+<text x="886" y="200" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Rf1 / Rf2 / Rf3</text>
+<text x="1040" y="200" font-size="13" text-anchor="start" font-weight="normal" fill="#222">10 k / 47 k / 100 k</text>
+<text x="1290" y="200" font-size="13" text-anchor="start" font-weight="normal" fill="#444">feedback (gain)</text>
+<text x="886" y="220" font-size="13" text-anchor="start" font-weight="bold" fill="#222">Cf1 / Cf2 / Cf3</text>
+<text x="1040" y="220" font-size="13" text-anchor="start" font-weight="normal" fill="#222">1 n / 220 p / 100 p (ceramic)</text>
+<text x="1290" y="220" font-size="13" text-anchor="start" font-weight="normal" fill="#444">rolls off highs and stabilises</text>
+<text x="886" y="240" font-size="13" text-anchor="start" font-weight="bold" fill="#222">C1</text>
+<text x="1040" y="240" font-size="13" text-anchor="start" font-weight="normal" fill="#222">10 µF electrolytic</text>
+<text x="1290" y="240" font-size="13" text-anchor="start" font-weight="normal" fill="#444">filters Vref</text>
+<text x="886" y="260" font-size="13" text-anchor="start" font-weight="bold" fill="#222">C2</text>
+<text x="1040" y="260" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 µF electrolytic</text>
+<text x="1290" y="260" font-size="13" text-anchor="start" font-weight="normal" fill="#444">filters Vf</text>
+<text x="886" y="280" font-size="13" text-anchor="start" font-weight="bold" fill="#222">C3</text>
+<text x="1040" y="280" font-size="13" text-anchor="start" font-weight="normal" fill="#222">100 nF ceramic</text>
+<text x="1290" y="280" font-size="13" text-anchor="start" font-weight="normal" fill="#444">right next to pins 8 and 4</text>
+<text x="886" y="300" font-size="13" text-anchor="start" font-weight="bold" fill="#222">JP1 a JP3</text>
+<text x="1040" y="300" font-size="13" text-anchor="start" font-weight="normal" fill="#222">link (pads or jumper)</text>
+<text x="1290" y="300" font-size="13" text-anchor="start" font-weight="normal" fill="#444">choose Rf: only one closed</text>
+<text x="886" y="320" font-size="13" text-anchor="start" font-weight="bold" fill="#222">J1</text>
+<text x="1040" y="320" font-size="13" text-anchor="start" font-weight="normal" fill="#222">4-pin terminal</text>
+<text x="1290" y="320" font-size="13" text-anchor="start" font-weight="normal" fill="#444">A, OUT, 9 V, GND</text>
+<rect x="40" y="365" width="1150" height="500" rx="8" fill="#fff8d0" stroke="#d9b800" stroke-width="3"/>
+<text x="56" y="389" font-size="14" text-anchor="start" font-weight="bold" fill="#7a5f00">TIA (transimpedance amplifier, TL072 half A)</text>
+<circle cx="80" cy="645" r="8" fill="#e6b800" stroke="#6b5a1e" stroke-width="2"/>
+<text x="60" y="625" font-size="14" text-anchor="start" font-weight="bold" fill="#222">J1-1 · A (photodiode pad A)</text>
+<path d="M80 645 H560" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="470" cy="645" r="4.5" fill="#222"/>
+<path d="M470 645 V410" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="470" cy="410" r="4.5" fill="#222"/>
+<path d="M470 410 H500" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="500" cy="410" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<circle cx="530" cy="410" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M503 402 Q515 386 527 402" fill="none" stroke="#888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="515" y="382" font-size="12" text-anchor="middle" font-weight="bold" fill="#555">JP1</text>
+<path d="M530 410 H590" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="590" cy="410" r="4.5" fill="#222"/>
+<path d="M590 410 H610" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="610.0" y="401" width="80" height="18" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M690 410 H710" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="710" cy="410" r="4.5" fill="#222"/>
+<path d="M590 410 V436 H646" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M646 424 V448" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 424 V448" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 436 H710 V410" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M710 410 H880" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="396" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">Rf1 · 10 k</text>
+<text x="722" y="442" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Cf1 · 1 nF</text>
+<circle cx="470" cy="480" r="4.5" fill="#222"/>
+<path d="M470 480 H500" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="500" cy="480" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<circle cx="530" cy="480" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M503 472 Q515 456 527 472" fill="none" stroke="#888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="515" y="452" font-size="12" text-anchor="middle" font-weight="bold" fill="#555">JP2</text>
+<path d="M530 480 H590" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="590" cy="480" r="4.5" fill="#222"/>
+<path d="M590 480 H610" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="610.0" y="471" width="80" height="18" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M690 480 H710" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="710" cy="480" r="4.5" fill="#222"/>
+<path d="M590 480 V506 H646" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M646 494 V518" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 494 V518" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 506 H710 V480" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M710 480 H880" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="466" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">Rf2 · 47 k</text>
+<text x="722" y="512" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Cf2 · 220 pF</text>
+<circle cx="880" cy="480" r="4.5" fill="#222"/>
+<circle cx="470" cy="550" r="4.5" fill="#222"/>
+<path d="M470 550 H500" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="500" cy="550" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<circle cx="530" cy="550" r="6" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M503 542 Q515 526 527 542" fill="none" stroke="#888" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<text x="515" y="522" font-size="12" text-anchor="middle" font-weight="bold" fill="#555">JP3</text>
+<path d="M530 550 H590" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="590" cy="550" r="4.5" fill="#222"/>
+<path d="M590 550 H610" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="610.0" y="541" width="80" height="18" fill="#fff" stroke="#222" stroke-width="2.2"/>
+<path d="M690 550 H710" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="710" cy="550" r="4.5" fill="#222"/>
+<path d="M590 550 V576 H646" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M646 564 V588" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 564 V588" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M654 576 H710 V550" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M710 550 H880" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="536" font-size="13" text-anchor="middle" font-weight="normal" fill="#222">Rf3 · 100 k</text>
+<text x="722" y="582" font-size="13" text-anchor="start" font-weight="normal" fill="#222">Cf3 · 100 pF</text>
+<circle cx="880" cy="550" r="4.5" fill="#222"/>
+<path d="M880 410 V700" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="880" cy="700" r="4.5" fill="#222"/>
+<text x="900" y="432" font-size="14" text-anchor="start" font-weight="bold" fill="#222">Close ONE jumper only (JP1/JP2/JP3):</text>
+<text x="900" y="452" font-size="14" text-anchor="start" font-weight="normal" fill="#444">gain: 10, 47 or 100 mV per µA.</text>
+<polygon points="560,620 560,780 720,700" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="566" y="652" font-size="22" text-anchor="start" font-weight="normal" fill="#222">−</text>
+<text x="566" y="772" font-size="22" text-anchor="start" font-weight="normal" fill="#222">+</text>
+<text x="578" y="705" font-size="13" text-anchor="start" font-weight="bold" fill="#222">U1A</text>
+<text x="578" y="722" font-size="12" text-anchor="start" font-weight="normal" fill="#555">TL072</text>
+<text x="548" y="638" font-size="13" text-anchor="end" font-weight="normal" fill="#a00">2</text>
+<text x="550" y="746" font-size="13" text-anchor="end" font-weight="normal" fill="#a00">3</text>
+<text x="730" y="692" font-size="13" text-anchor="start" font-weight="normal" fill="#a00">1</text>
+<path d="M720 700 H1150" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="1150" cy="700" r="8" fill="#e6b800" stroke="#6b5a1e" stroke-width="2"/>
+<text x="1140" y="682" font-size="14" text-anchor="end" font-weight="bold" fill="#222">J1-2 · OUT → Co + pad</text>
+<path d="M560 755 H500" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="450" y="743" width="50" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="475.0" y="760.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vref</text>
+<path d="M640 660 V626" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="624.0" y="602" width="32.0" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="640.0" y="619.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vf</text>
+<text x="652" y="646" font-size="13" text-anchor="start" font-weight="normal" fill="#a00">8</text>
+<path d="M640 740 V800" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M640 800 V804" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M630.0 804 H650.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M633.5 809 H646.5" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M637.0 814 H643.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<text x="652" y="775" font-size="13" text-anchor="start" font-weight="normal" fill="#a00">4</text>
+<rect x="1220" y="365" width="480" height="260" rx="8" fill="#fff8d0" stroke="#d9b800" stroke-width="3"/>
+<text x="1236" y="389" font-size="14" text-anchor="start" font-weight="bold" fill="#7a5f00">U1B: the other half of the TL072 (unused)</text>
+<polygon points="1300,440 1300,560 1420,500" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="1306" y="472" font-size="20" text-anchor="start" font-weight="normal" fill="#222">−</text>
+<text x="1306" y="550" font-size="20" text-anchor="start" font-weight="normal" fill="#222">+</text>
+<text x="1326" y="505" font-size="12" text-anchor="start" font-weight="bold" fill="#222">U1B</text>
+<path d="M1300 465 H1270 V415 H1460 V500 H1420" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M1300 535 H1260" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="1210" y="523" width="50" height="24" rx="5" fill="#fff" stroke="#222" stroke-width="1.8"/>
+<text x="1235.0" y="540.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#222">Vref</text>
+<text x="1288" y="458" font-size="13" text-anchor="end" font-weight="normal" fill="#a00">6</text>
+<text x="1288" y="528" font-size="13" text-anchor="end" font-weight="normal" fill="#a00">5</text>
+<text x="1432" y="492" font-size="13" text-anchor="start" font-weight="normal" fill="#a00">7</text>
+<text x="1236" y="598" font-size="13" text-anchor="start" font-weight="normal" fill="#444">Tied as a follower to Vref: it neither oscillates nor adds noise.</text>
+<rect x="1220" y="645" width="480" height="220" rx="8" fill="#f3f3f3" stroke="#bbb" stroke-width="3"/>
+<text x="1236" y="669" font-size="14" text-anchor="start" font-weight="bold" fill="#555">TL072 · pinout (top view)</text>
+<rect x="1400" y="690" width="80" height="160" fill="#333" rx="3"/><path d="M1420 690 a20 20 0 0 0 40 0" fill="#f3f3f3"/>
+<rect x="1385" y="714" width="15" height="8" fill="#bbb"/><rect x="1480" y="714" width="15" height="8" fill="#bbb"/>
+<text x="1378" y="723" font-size="13" text-anchor="end" font-weight="normal" fill="#222">1 · OUT A</text>
+<text x="1502" y="723" font-size="13" text-anchor="start" font-weight="normal" fill="#222">8 · V+ (Vf)</text>
+<rect x="1385" y="752" width="15" height="8" fill="#bbb"/><rect x="1480" y="752" width="15" height="8" fill="#bbb"/>
+<text x="1378" y="761" font-size="13" text-anchor="end" font-weight="normal" fill="#222">2 · − A</text>
+<text x="1502" y="761" font-size="13" text-anchor="start" font-weight="normal" fill="#222">7 · OUT B</text>
+<rect x="1385" y="790" width="15" height="8" fill="#bbb"/><rect x="1480" y="790" width="15" height="8" fill="#bbb"/>
+<text x="1378" y="799" font-size="13" text-anchor="end" font-weight="normal" fill="#222">3 · + A</text>
+<text x="1502" y="799" font-size="13" text-anchor="start" font-weight="normal" fill="#222">6 · − B</text>
+<rect x="1385" y="828" width="15" height="8" fill="#bbb"/><rect x="1480" y="828" width="15" height="8" fill="#bbb"/>
+<text x="1378" y="837" font-size="13" text-anchor="end" font-weight="normal" fill="#222">4 · V− (GND)</text>
+<text x="1502" y="837" font-size="13" text-anchor="start" font-weight="normal" fill="#222">5 · + B</text>
+<rect x="40" y="885" width="1660" height="250" rx="8" fill="#fbfbfb" stroke="#bbb" stroke-width="2"/>
+<text x="60" y="914" font-size="16" text-anchor="start" font-weight="bold" fill="#222">HOW IT WORKS</text>
+<text x="60" y="944" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Vout = Vref − I(PD) × Rf. With more light the output DROPS (PD has K at 9 V); irrelevant for audio.</text>
+<text x="60" y="970" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Rf1 gives 10 mV per µA, Rf2 47 mV per µA and Rf3 100 mV per µA.</text>
+<text x="60" y="996" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Vref = Vf / 2 ≈ 4.3 V. At rest pins 1, 2 and 3 sit at that value, slightly lower with ambient light (20 µA × 10 k = 0.2 V).</text>
+<text x="60" y="1022" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Vf ≈ 8.7 V: the TL072 draws about 3 mA and R3 (100 Ω) drops ~0.3 V. Estimate from typical consumption.</text>
+<text x="60" y="1048" font-size="14" text-anchor="start" font-weight="normal" fill="#222">I(PD) × Rf must stay below ~2.5 V with the full beam (0.1–0.4 mA, estimated): with 10 k you just make it.</text>
+<text x="60" y="1090" font-size="14" text-anchor="start" font-weight="normal" fill="#444">Cf is chosen to roll off near 15 kHz: Cf ≈ 1 / (2π · Rf · 15 kHz).</text>
+<text x="960" y="914" font-size="16" text-anchor="start" font-weight="bold" fill="#222">ASSEMBLY AND TEST</text>
+<text x="960" y="944" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Keep Rf, Cf and the A wire as short as possible, next to pin 2.</text>
+<text x="960" y="970" font-size="14" text-anchor="start" font-weight="normal" fill="#222">C3 right next to TL072 pins 8 and 4.</text>
+<text x="960" y="996" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Start with JP1 (10 k) and check whether the signal is strong enough.</text>
+<text x="960" y="1022" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Before joining OUT to Co: measure pin 3 ≈ 4.3 V and pin 1 ≈ 4.3 V without strong light.</text>
+<text x="960" y="1048" font-size="14" text-anchor="start" font-weight="normal" fill="#222">Twist the 9 V and GND wires; keep A and OUT short.</text>
+</svg>
